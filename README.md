@@ -277,7 +277,8 @@ Buienradar (🇬🇧 literally shower radar) is a popular weather website in the
 P2000 is like a police scanner, but only in text, and is freely available. Many sites display information about emergency service calls.
 
 <https://alarmeringen.nl/>  
-<http://www.p2000-online.net/>
+<http://www.p2000-online.net/>  
+<https://p2000overzicht.nl/>
 
 ### 📰 Delpher
 
